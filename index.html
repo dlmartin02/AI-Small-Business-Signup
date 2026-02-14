@@ -11,49 +11,60 @@
   <!-- Hero Section -->
   <header class="hero">
     <div class="container">
-      <div class="hero-badge">Free Weekly Newsletter</div>
-      <h1>AI Made Simple for <span class="highlight">Small Business</span></h1>
-      <p class="hero-subtitle">
-        Practical, no-hype guidance on integrating artificial intelligence into your
-        business — delivered to your inbox every week.
-      </p>
+      <div class="hero-split">
+        <div class="hero-content">
+          <div class="hero-badge">Free Weekly Newsletter</div>
+          <h1>AI Made Simple for <span class="highlight">Small Business</span></h1>
+          <p class="hero-subtitle">
+            Practical, no-hype guidance on integrating artificial intelligence into your
+            business — delivered to your inbox every week.
+          </p>
 
-      <form id="signup-form" class="signup-form" aria-label="Newsletter signup">
-        <div class="form-group">
-          <div class="input-row">
-            <div class="input-wrapper">
-              <input
-                type="text"
-                id="first-name"
-                name="first_name"
-                placeholder="First name"
-                required
-                autocomplete="given-name"
-              >
+          <form id="signup-form" class="signup-form" aria-label="Newsletter signup">
+            <div class="form-group">
+              <div class="input-row">
+                <div class="input-wrapper">
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="first_name"
+                    placeholder="First name"
+                    required
+                    autocomplete="given-name"
+                  >
+                </div>
+                <div class="input-wrapper">
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@company.com"
+                    required
+                    autocomplete="email"
+                  >
+                </div>
+                <button type="submit" class="btn-signup">
+                  <span class="btn-text">Subscribe</span>
+                  <span class="btn-loading hidden" aria-hidden="true">
+                    <svg class="spinner" viewBox="0 0 24 24" width="20" height="20">
+                      <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="30 70" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+              <p class="form-hint">Join 100% free. Unsubscribe anytime. No spam, ever.</p>
+              <p id="form-error" class="form-error hidden" role="alert"></p>
             </div>
-            <div class="input-wrapper">
-              <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="you@company.com"
-                required
-                autocomplete="email"
-              >
-            </div>
-            <button type="submit" class="btn-signup">
-              <span class="btn-text">Subscribe</span>
-              <span class="btn-loading hidden" aria-hidden="true">
-                <svg class="spinner" viewBox="0 0 24 24" width="20" height="20">
-                  <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="30 70" stroke-linecap="round"/>
-                </svg>
-              </span>
-            </button>
-          </div>
-          <p class="form-hint">Join 100% free. Unsubscribe anytime. No spam, ever.</p>
-          <p id="form-error" class="form-error hidden" role="alert"></p>
+          </form>
         </div>
-      </form>
+        <div class="hero-image">
+          <img
+            src="https://images.pexels.com/photos/5668872/pexels-photo-5668872.jpeg?auto=compress&cs=tinysrgb&w=600"
+            alt="Business owner working on a laptop with a cup of coffee"
+            loading="eager"
+          >
+        </div>
+      </div>
     </div>
   </header>
 
@@ -107,6 +118,38 @@
     </div>
   </section>
 
+  <!-- Photo Feature Section -->
+  <section class="photo-feature">
+    <div class="container">
+      <div class="photo-grid">
+        <div class="photo-card">
+          <img
+            src="https://images.pexels.com/photos/17483849/pexels-photo-17483849.jpeg?auto=compress&cs=tinysrgb&w=600"
+            alt="Artistic illustration of AI chip design and computer vision"
+            loading="lazy"
+          >
+          <div class="photo-card-label">AI-Powered Tools</div>
+        </div>
+        <div class="photo-card">
+          <img
+            src="https://images.pexels.com/photos/7163395/pexels-photo-7163395.jpeg?auto=compress&cs=tinysrgb&w=600"
+            alt="Business people collaborating in a modern office with laptops"
+            loading="lazy"
+          >
+          <div class="photo-card-label">Team Productivity</div>
+        </div>
+        <div class="photo-card">
+          <img
+            src="https://images.pexels.com/photos/16689312/pexels-photo-16689312.jpeg?auto=compress&cs=tinysrgb&w=600"
+            alt="ChatGPT app displayed on a smartphone next to a laptop"
+            loading="lazy"
+          >
+          <div class="photo-card-label">ChatGPT for Business</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Topics Section -->
   <section class="topics" aria-labelledby="topics-heading">
     <div class="container">
@@ -135,30 +178,39 @@
       <p class="audience-subtitle">
         You don't need a tech background. If you can send an email, you can use AI to improve your business. This newsletter is for:
       </p>
-      <div class="audience-grid">
-        <div class="audience-item">
-          <span class="checkmark" aria-hidden="true">&#10003;</span>
-          <span>Solopreneurs looking to do more with less</span>
+      <div class="audience-split">
+        <div class="audience-image">
+          <img
+            src="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=600"
+            alt="Three people smiling while having a business meeting"
+            loading="lazy"
+          >
         </div>
-        <div class="audience-item">
-          <span class="checkmark" aria-hidden="true">&#10003;</span>
-          <span>Small business owners with 1-50 employees</span>
-        </div>
-        <div class="audience-item">
-          <span class="checkmark" aria-hidden="true">&#10003;</span>
-          <span>Freelancers wanting to boost productivity</span>
-        </div>
-        <div class="audience-item">
-          <span class="checkmark" aria-hidden="true">&#10003;</span>
-          <span>Local businesses exploring online growth</span>
-        </div>
-        <div class="audience-item">
-          <span class="checkmark" aria-hidden="true">&#10003;</span>
-          <span>Side hustlers building something new</span>
-        </div>
-        <div class="audience-item">
-          <span class="checkmark" aria-hidden="true">&#10003;</span>
-          <span>Anyone curious about AI but unsure where to start</span>
+        <div class="audience-grid">
+          <div class="audience-item">
+            <span class="checkmark" aria-hidden="true">&#10003;</span>
+            <span>Solopreneurs looking to do more with less</span>
+          </div>
+          <div class="audience-item">
+            <span class="checkmark" aria-hidden="true">&#10003;</span>
+            <span>Small business owners with 1-50 employees</span>
+          </div>
+          <div class="audience-item">
+            <span class="checkmark" aria-hidden="true">&#10003;</span>
+            <span>Freelancers wanting to boost productivity</span>
+          </div>
+          <div class="audience-item">
+            <span class="checkmark" aria-hidden="true">&#10003;</span>
+            <span>Local businesses exploring online growth</span>
+          </div>
+          <div class="audience-item">
+            <span class="checkmark" aria-hidden="true">&#10003;</span>
+            <span>Side hustlers building something new</span>
+          </div>
+          <div class="audience-item">
+            <span class="checkmark" aria-hidden="true">&#10003;</span>
+            <span>Anyone curious about AI but unsure where to start</span>
+          </div>
         </div>
       </div>
     </div>
@@ -213,6 +265,7 @@
   <footer class="footer">
     <div class="container">
       <p>&copy; 2026 AI for Small Business. All rights reserved.</p>
+      <p class="photo-credit">Photos by <a href="https://www.pexels.com/@sora-shimazaki/" target="_blank" rel="noopener">Sora Shimazaki</a>, <a href="https://www.pexels.com/@google-deepmind/" target="_blank" rel="noopener">Google DeepMind</a>, <a href="https://www.pexels.com/@shkrabastudio/" target="_blank" rel="noopener">Antoni Shkraba</a>, <a href="https://www.pexels.com/@shantanu-kumar-431078/" target="_blank" rel="noopener">Shantanu Kumar</a>, and <a href="https://www.pexels.com/@fauxels/" target="_blank" rel="noopener">fauxels</a> on <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></p>
     </div>
   </footer>
 
