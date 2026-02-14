@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI for Small Business — Weekly Newsletter</title>
+  <meta name="description" content="A free weekly newsletter helping small business owners integrate AI into their operations. Practical tips, real examples, no hype.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-badge">Free Weekly Newsletter</div>
+      <h1>AI Made Simple for <span class="highlight">Small Business</span></h1>
+      <p class="hero-subtitle">
+        Practical, no-hype guidance on integrating artificial intelligence into your
+        business — delivered to your inbox every week.
+      </p>
+
+      <form id="signup-form" class="signup-form" aria-label="Newsletter signup">
+        <div class="form-group">
+          <div class="input-row">
+            <div class="input-wrapper">
+              <input
+                type="text"
+                id="first-name"
+                name="first_name"
+                placeholder="First name"
+                required
+                autocomplete="given-name"
+              >
+            </div>
+            <div class="input-wrapper">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@company.com"
+                required
+                autocomplete="email"
+              >
+            </div>
+            <button type="submit" class="btn-signup">
+              <span class="btn-text">Subscribe</span>
+              <span class="btn-loading hidden" aria-hidden="true">
+                <svg class="spinner" viewBox="0 0 24 24" width="20" height="20">
+                  <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="30 70" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+          </div>
+          <p class="form-hint">Join 100% free. Unsubscribe anytime. No spam, ever.</p>
+          <p id="form-error" class="form-error hidden" role="alert"></p>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <!-- What You'll Get Section -->
+  <section class="benefits" aria-labelledby="benefits-heading">
+    <div class="container">
+      <h2 id="benefits-heading">What you'll get every week</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3>AI Tool Reviews</h3>
+          <p>Honest breakdowns of AI tools that actually help small businesses — not enterprise software dressed up for SMBs.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3>Step-by-Step Tutorials</h3>
+          <p>Hands-on guides for automating tasks, writing with AI, generating images, and streamlining your workflow.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3>Real-World Case Studies</h3>
+          <p>See how other small businesses are using AI to save time, cut costs, and grow — with actual numbers.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3>5-Minute Reads</h3>
+          <p>You're busy running a business. Every issue is concise, actionable, and respects your time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics Section -->
+  <section class="topics" aria-labelledby="topics-heading">
+    <div class="container">
+      <h2 id="topics-heading">Topics we cover</h2>
+      <div class="topics-list">
+        <span class="topic-tag">ChatGPT for Business</span>
+        <span class="topic-tag">AI Marketing</span>
+        <span class="topic-tag">Automating Operations</span>
+        <span class="topic-tag">AI Customer Service</span>
+        <span class="topic-tag">Content Creation</span>
+        <span class="topic-tag">Data & Analytics</span>
+        <span class="topic-tag">Cost Savings</span>
+        <span class="topic-tag">AI Strategy</span>
+        <span class="topic-tag">Prompt Engineering</span>
+        <span class="topic-tag">Social Media AI</span>
+        <span class="topic-tag">Email Automation</span>
+        <span class="topic-tag">Hiring & HR</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who It's For Section -->
+  <section class="audience" aria-labelledby="audience-heading">
+    <div class="container">
+      <h2 id="audience-heading">Built for business owners, not engineers</h2>
+      <p class="audience-subtitle">
+        You don't need a tech background. If you can send an email, you can use AI to improve your business. This newsletter is for:
+      </p>
+      <div class="audience-grid">
+        <div class="audience-item">
+          <span class="checkmark" aria-hidden="true">&#10003;</span>
+          <span>Solopreneurs looking to do more with less</span>
+        </div>
+        <div class="audience-item">
+          <span class="checkmark" aria-hidden="true">&#10003;</span>
+          <span>Small business owners with 1-50 employees</span>
+        </div>
+        <div class="audience-item">
+          <span class="checkmark" aria-hidden="true">&#10003;</span>
+          <span>Freelancers wanting to boost productivity</span>
+        </div>
+        <div class="audience-item">
+          <span class="checkmark" aria-hidden="true">&#10003;</span>
+          <span>Local businesses exploring online growth</span>
+        </div>
+        <div class="audience-item">
+          <span class="checkmark" aria-hidden="true">&#10003;</span>
+          <span>Side hustlers building something new</span>
+        </div>
+        <div class="audience-item">
+          <span class="checkmark" aria-hidden="true">&#10003;</span>
+          <span>Anyone curious about AI but unsure where to start</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Section -->
+  <section class="cta" aria-labelledby="cta-heading">
+    <div class="container">
+      <h2 id="cta-heading">Start learning AI — one email at a time</h2>
+      <p class="cta-subtitle">Join business owners who are staying ahead of the curve. Free forever.</p>
+
+      <form id="signup-form-bottom" class="signup-form" aria-label="Newsletter signup">
+        <div class="form-group">
+          <div class="input-row">
+            <div class="input-wrapper">
+              <input
+                type="text"
+                id="first-name-bottom"
+                name="first_name"
+                placeholder="First name"
+                required
+                autocomplete="given-name"
+              >
+            </div>
+            <div class="input-wrapper">
+              <input
+                type="email"
+                id="email-bottom"
+                name="email"
+                placeholder="you@company.com"
+                required
+                autocomplete="email"
+              >
+            </div>
+            <button type="submit" class="btn-signup">
+              <span class="btn-text">Subscribe</span>
+              <span class="btn-loading hidden" aria-hidden="true">
+                <svg class="spinner" viewBox="0 0 24 24" width="20" height="20">
+                  <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="30 70" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </button>
+          </div>
+          <p class="form-hint">Join 100% free. Unsubscribe anytime. No spam, ever.</p>
+          <p id="form-error-bottom" class="form-error hidden" role="alert"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 AI for Small Business. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Success Modal -->
+  <div id="success-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+          <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+      </div>
+      <h3 id="modal-title">You're in!</h3>
+      <p>Check your inbox for a welcome email. Your first issue arrives next week.</p>
+      <button class="btn-modal-close" id="modal-close">Got it</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
