@@ -70,15 +70,14 @@ document.addEventListener('DOMContentLoaded', () => {
       btnLoading.setAttribute('aria-hidden', 'false');
 
       try {
-        // Simulate API call (replace with your newsletter service endpoint)
-        await simulateSignup(firstName, email);
+        await subscribeToKit(firstName, email);
 
         // Success
         nameInput.value = '';
         emailInput.value = '';
         openModal();
       } catch (err) {
-        showError(errorEl, null, 'Something went wrong. Please try again.');
+        showError(errorEl, null, err.message || 'Something went wrong. Please try again.');
       } finally {
         submitBtn.disabled = false;
         btnText.classList.remove('hidden');
@@ -112,21 +111,19 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.style.overflow = '';
   }
 
-  // Placeholder — replace with a real API call to your newsletter provider
-  // (e.g., Mailchimp, ConvertKit, Buttondown, Resend, etc.)
-  function simulateSignup(name, email) {
-    return new Promise((resolve) => {
-      setTimeout(resolve, 800);
-    });
+  // ConvertKit (Kit) form integration
+  const KIT_FORM_ID = '9088108';
 
-    // Example real integration (uncomment and adapt):
-    // return fetch('https://your-api.com/subscribe', {
-    //   method: 'POST',
-    //   headers: { 'Content-Type': 'application/json' },
-    //   body: JSON.stringify({ first_name: name, email: email }),
-    // }).then((res) => {
-    //   if (!res.ok) throw new Error('Signup failed');
-    //   return res.json();
-    // });
+  function subscribeToKit(firstName, email) {
+    const formData = new FormData();
+    formData.append('email_address', email);
+    formData.append('fields[first_name]', firstName);
+
+    return fetch(`https://app.kit.com/forms/${KIT_FORM_ID}/subscriptions`, {
+      method: 'POST',
+      body: formData,
+    }).then((res) => {
+      if (!res.ok) throw new Error('Signup failed. Please try again.');
+    });
   }
 });
