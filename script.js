@@ -117,12 +117,12 @@ document.addEventListener('DOMContentLoaded', () => {
   function subscribeToKit(firstName, email) {
     const formData = new FormData();
     formData.append('email_address', email);
-    formData.append('fields[first_name]', firstName);
+    formData.append('first_name', firstName);
 
     return fetch(`https://app.kit.com/forms/${KIT_FORM_ID}/subscriptions`, {
       method: 'POST',
       body: formData,
-    }).then((res) => {
+    }).then(async (res) => {
       if (!res.ok) throw new Error('Signup failed. Please try again.');
     });
   }
