@@ -3,269 +3,642 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI for Small Business — Weekly Newsletter</title>
-  <meta name="description" content="A free weekly newsletter helping small business owners integrate AI into their operations. Practical tips, real examples, no hype.">
+  <title>Precision Auto Body — Expert Collision Repair &amp; Auto Body Services</title>
+  <meta name="description" content="Professional auto body repair, collision restoration, paint services, and dent removal. Trusted by thousands of customers. Get a free estimate today.">
   <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="currentColor"/>
+            <path d="M8 20h16M10 16h12M7 24h18M11 12h10" stroke="#0f1117" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">Precision <span class="logo-accent">Auto Body</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-link btn-nav">Get Free Estimate</a></li>
+      </ul>
+    </div>
+  </nav>
+
   <!-- Hero Section -->
   <header class="hero">
+    <div class="hero-overlay"></div>
     <div class="container">
-      <div class="hero-split">
-        <div class="hero-content">
-          <div class="hero-badge">Free Weekly Newsletter</div>
-          <h1>AI Made Simple for <span class="highlight">Small Business</span></h1>
-          <p class="hero-subtitle">
-            Practical, no-hype guidance on integrating artificial intelligence into your
-            business — delivered to your inbox every week.
-          </p>
-
-          <form id="signup-form" class="signup-form" aria-label="Newsletter signup">
-            <div class="form-group">
-              <div class="input-row">
-                <div class="input-wrapper">
-                  <input
-                    type="text"
-                    id="first-name"
-                    name="first_name"
-                    placeholder="First name"
-                    required
-                    autocomplete="given-name"
-                  >
-                </div>
-                <div class="input-wrapper">
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="you@company.com"
-                    required
-                    autocomplete="email"
-                  >
-                </div>
-                <button type="submit" class="btn-signup">
-                  <span class="btn-text">Subscribe</span>
-                  <span class="btn-loading hidden" aria-hidden="true">
-                    <svg class="spinner" viewBox="0 0 24 24" width="20" height="20">
-                      <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="30 70" stroke-linecap="round"/>
-                    </svg>
-                  </span>
-                </button>
-              </div>
-              <p class="form-hint">Join 100% free. Unsubscribe anytime. No spam, ever.</p>
-              <p id="form-error" class="form-error hidden" role="alert"></p>
-            </div>
-          </form>
+      <div class="hero-content">
+        <div class="hero-badge">Trusted Since 2005</div>
+        <h1>Expert Auto Body <span class="highlight">Repair &amp; Restoration</span></h1>
+        <p class="hero-subtitle">
+          From minor dents to major collision repair, our certified technicians restore your
+          vehicle to factory-perfect condition. Insurance claims welcome.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get a Free Estimate</a>
+          <a href="tel:+15551234567" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call (555) 123-4567
+          </a>
         </div>
-        <div class="hero-image">
-          <img
-            src="https://images.pexels.com/photos/5668872/pexels-photo-5668872.jpeg?auto=compress&cs=tinysrgb&w=600"
-            alt="Business owner working on a laptop with a cup of coffee"
-            loading="eager"
-          >
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">20+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">15K+</span>
+            <span class="stat-label">Cars Repaired</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">4.9</span>
+            <span class="stat-label">Star Rating</span>
+          </div>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- What You'll Get Section -->
-  <section class="benefits" aria-labelledby="benefits-heading">
+  <!-- Services Section -->
+  <section class="services" id="services" aria-labelledby="services-heading">
     <div class="container">
-      <h2 id="benefits-heading">What you'll get every week</h2>
-      <div class="benefits-grid">
-        <div class="benefit-card">
-          <div class="benefit-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-              <path d="M2 17l10 5 10-5"/>
-              <path d="M2 12l10 5 10-5"/>
-            </svg>
-          </div>
-          <h3>AI Tool Reviews</h3>
-          <p>Honest breakdowns of AI tools that actually help small businesses — not enterprise software dressed up for SMBs.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-              <line x1="8" y1="21" x2="16" y2="21"/>
-              <line x1="12" y1="17" x2="12" y2="21"/>
-            </svg>
-          </div>
-          <h3>Step-by-Step Tutorials</h3>
-          <p>Hands-on guides for automating tasks, writing with AI, generating images, and streamlining your workflow.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-            </svg>
-          </div>
-          <h3>Real-World Case Studies</h3>
-          <p>See how other small businesses are using AI to save time, cut costs, and grow — with actual numbers.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"/>
-              <path d="M12 6v6l4 2"/>
-            </svg>
-          </div>
-          <h3>5-Minute Reads</h3>
-          <p>You're busy running a business. Every issue is concise, actionable, and respects your time.</p>
-        </div>
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2 id="services-heading">Our Services</h2>
+        <p class="section-subtitle">Comprehensive auto body repair solutions using state-of-the-art equipment and factory-certified techniques.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- Photo Feature Section -->
-  <section class="photo-feature">
-    <div class="container">
-      <div class="photo-grid">
-        <div class="photo-card">
-          <img
-            src="https://images.pexels.com/photos/17483849/pexels-photo-17483849.jpeg?auto=compress&cs=tinysrgb&w=600"
-            alt="Artistic illustration of AI chip design and computer vision"
-            loading="lazy"
-          >
-          <div class="photo-card-label">AI-Powered Tools</div>
-        </div>
-        <div class="photo-card">
-          <img
-            src="https://images.pexels.com/photos/7163395/pexels-photo-7163395.jpeg?auto=compress&cs=tinysrgb&w=600"
-            alt="Business people collaborating in a modern office with laptops"
-            loading="lazy"
-          >
-          <div class="photo-card-label">Team Productivity</div>
-        </div>
-        <div class="photo-card">
-          <img
-            src="https://images.pexels.com/photos/16689312/pexels-photo-16689312.jpeg?auto=compress&cs=tinysrgb&w=600"
-            alt="ChatGPT app displayed on a smartphone next to a laptop"
-            loading="lazy"
-          >
-          <div class="photo-card-label">ChatGPT for Business</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Topics Section -->
-  <section class="topics" aria-labelledby="topics-heading">
-    <div class="container">
-      <h2 id="topics-heading">Topics we cover</h2>
-      <div class="topics-list">
-        <span class="topic-tag">ChatGPT for Business</span>
-        <span class="topic-tag">AI Marketing</span>
-        <span class="topic-tag">Automating Operations</span>
-        <span class="topic-tag">AI Customer Service</span>
-        <span class="topic-tag">Content Creation</span>
-        <span class="topic-tag">Data & Analytics</span>
-        <span class="topic-tag">Cost Savings</span>
-        <span class="topic-tag">AI Strategy</span>
-        <span class="topic-tag">Prompt Engineering</span>
-        <span class="topic-tag">Social Media AI</span>
-        <span class="topic-tag">Email Automation</span>
-        <span class="topic-tag">Hiring & HR</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Who It's For Section -->
-  <section class="audience" aria-labelledby="audience-heading">
-    <div class="container">
-      <h2 id="audience-heading">Built for business owners, not engineers</h2>
-      <p class="audience-subtitle">
-        You don't need a tech background. If you can send an email, you can use AI to improve your business. This newsletter is for:
-      </p>
-      <div class="audience-split">
-        <div class="audience-image">
-          <img
-            src="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=600"
-            alt="Three people smiling while having a business meeting"
-            loading="lazy"
-          >
-        </div>
-        <div class="audience-grid">
-          <div class="audience-item">
-            <span class="checkmark" aria-hidden="true">&#10003;</span>
-            <span>Solopreneurs looking to do more with less</span>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Collision repair work being performed on a vehicle"
+              loading="lazy"
+            >
           </div>
-          <div class="audience-item">
-            <span class="checkmark" aria-hidden="true">&#10003;</span>
-            <span>Small business owners with 1-50 employees</span>
-          </div>
-          <div class="audience-item">
-            <span class="checkmark" aria-hidden="true">&#10003;</span>
-            <span>Freelancers wanting to boost productivity</span>
-          </div>
-          <div class="audience-item">
-            <span class="checkmark" aria-hidden="true">&#10003;</span>
-            <span>Local businesses exploring online growth</span>
-          </div>
-          <div class="audience-item">
-            <span class="checkmark" aria-hidden="true">&#10003;</span>
-            <span>Side hustlers building something new</span>
-          </div>
-          <div class="audience-item">
-            <span class="checkmark" aria-hidden="true">&#10003;</span>
-            <span>Anyone curious about AI but unsure where to start</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Final CTA Section -->
-  <section class="cta" aria-labelledby="cta-heading">
-    <div class="container">
-      <h2 id="cta-heading">Start learning AI — one email at a time</h2>
-      <p class="cta-subtitle">Join business owners who are staying ahead of the curve. Free forever.</p>
-
-      <form id="signup-form-bottom" class="signup-form" aria-label="Newsletter signup">
-        <div class="form-group">
-          <div class="input-row">
-            <div class="input-wrapper">
-              <input
-                type="text"
-                id="first-name-bottom"
-                name="first_name"
-                placeholder="First name"
-                required
-                autocomplete="given-name"
-              >
+          <div class="service-body">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12.8V16c0 .6.4 1 1 1h2"/>
+                <circle cx="7" cy="17" r="2"/>
+                <path d="M9 17h6"/>
+                <circle cx="17" cy="17" r="2"/>
+              </svg>
             </div>
-            <div class="input-wrapper">
-              <input
-                type="email"
-                id="email-bottom"
-                name="email"
-                placeholder="you@company.com"
-                required
-                autocomplete="email"
-              >
+            <h3>Collision Repair</h3>
+            <p>Full-service collision repair from minor fender benders to major structural damage. We work with all insurance companies.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Professional auto painting in a spray booth"
+              loading="lazy"
+            >
+          </div>
+          <div class="service-body">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
             </div>
-            <button type="submit" class="btn-signup">
-              <span class="btn-text">Subscribe</span>
+            <h3>Auto Painting</h3>
+            <p>Expert color matching and painting using premium automotive paints. From spot repairs to complete paint jobs with a flawless finish.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.pexels.com/photos/3807386/pexels-photo-3807386.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Dent removal technician working on a car panel"
+              loading="lazy"
+            >
+          </div>
+          <div class="service-body">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>Dent Removal</h3>
+            <p>Paintless dent repair (PDR) for hail damage, door dings, and minor dents. Preserve your original factory paint finish.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.pexels.com/photos/4489702/pexels-photo-4489702.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Frame straightening equipment in auto body shop"
+              loading="lazy"
+            >
+          </div>
+          <div class="service-body">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                <line x1="3" y1="9" x2="21" y2="9"/>
+                <line x1="9" y1="21" x2="9" y2="9"/>
+              </svg>
+            </div>
+            <h3>Frame Straightening</h3>
+            <p>Computerized frame measuring and straightening to ensure proper structural alignment and your vehicle's safety integrity.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.pexels.com/photos/3807329/pexels-photo-3807329.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Scratch and scuff repair on a car surface"
+              loading="lazy"
+            >
+          </div>
+          <div class="service-body">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/>
+              </svg>
+            </div>
+            <h3>Scratch &amp; Scuff Repair</h3>
+            <p>Professional scratch removal and surface restoration. We'll make those unsightly marks disappear, leaving a showroom-quality finish.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image">
+            <img
+              src="https://images.pexels.com/photos/4489765/pexels-photo-4489765.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Insurance claims paperwork and vehicle inspection"
+              loading="lazy"
+            >
+          </div>
+          <div class="service-body">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Insurance Claims</h3>
+            <p>We handle the entire insurance claims process for you. Direct billing with all major insurance carriers. Stress-free from start to finish.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img
+              src="https://images.pexels.com/photos/3807811/pexels-photo-3807811.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Auto body shop facility exterior"
+              loading="lazy"
+            >
+          </div>
+          <div class="about-img-secondary">
+            <img
+              src="https://images.pexels.com/photos/3807605/pexels-photo-3807605.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Skilled technician performing auto body repair"
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">About Us</span>
+          <h2 id="about-heading">Restoring Vehicles &amp; Trust Since 2005</h2>
+          <p>
+            At Precision Auto Body, we've built our reputation on quality craftsmanship, honest
+            service, and treating every vehicle as if it were our own. Our team of I-CAR certified
+            technicians uses the latest repair technology to deliver results that exceed expectations.
+          </p>
+          <p>
+            We understand that dealing with vehicle damage is stressful. That's why we make the
+            repair process as smooth as possible — from free estimates to insurance coordination
+            to keeping you updated every step of the way.
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>I-CAR Certified Technicians</span>
+            </div>
+            <div class="about-feature">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Lifetime Warranty on Repairs</span>
+            </div>
+            <div class="about-feature">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>State-of-the-Art Equipment</span>
+            </div>
+            <div class="about-feature">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>All Insurance Companies Accepted</span>
+            </div>
+            <div class="about-feature">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Free Towing Available</span>
+            </div>
+            <div class="about-feature">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Rental Car Assistance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process" aria-labelledby="process-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How It Works</span>
+        <h2 id="process-heading">Our Repair Process</h2>
+        <p class="section-subtitle">We make getting your car repaired simple, transparent, and stress-free.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-number">1</div>
+          <h3>Free Estimate</h3>
+          <p>Bring your vehicle in or send us photos for a detailed, no-obligation repair estimate.</p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">2</div>
+          <h3>Insurance Coordination</h3>
+          <p>We work directly with your insurance company to handle all paperwork and approvals.</p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">3</div>
+          <h3>Expert Repair</h3>
+          <p>Our certified technicians restore your vehicle using factory-approved parts and methods.</p>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">4</div>
+          <h3>Quality Delivery</h3>
+          <p>After rigorous quality inspection, we deliver your vehicle looking like new with a lifetime warranty.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Work</span>
+        <h2 id="gallery-heading">Before &amp; After Gallery</h2>
+        <p class="section-subtitle">See the quality of our work for yourself. Every repair is completed to the highest standard.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img
+            src="https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Before and after collision repair on sedan"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-label">Collision Repair</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Complete auto paint restoration"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-label">Full Paint Restoration</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.pexels.com/photos/3807386/pexels-photo-3807386.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Paintless dent removal result"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-label">Dent Removal</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.pexels.com/photos/3807329/pexels-photo-3807329.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Scratch repair and paint blending"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-label">Scratch Repair</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item-wide">
+          <img
+            src="https://images.pexels.com/photos/3807811/pexels-photo-3807811.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Full vehicle restoration project"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-label">Full Restoration</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.pexels.com/photos/4489702/pexels-photo-4489702.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Frame repair completed"
+            loading="lazy"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-label">Frame Repair</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2 id="testimonials-heading">What Our Customers Say</h2>
+        <p class="section-subtitle">Don't just take our word for it. Here's what real customers have to say about their experience.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote>
+            "After a bad accident, I was devastated. Precision Auto Body made my car look brand new again. They handled everything with my insurance and kept me updated throughout. Couldn't be happier!"
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">MR</div>
+            <div>
+              <div class="author-name">Maria Rodriguez</div>
+              <div class="author-detail">Collision Repair Customer</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote>
+            "These guys are the real deal. Fast turnaround, incredible attention to detail, and fair pricing. My truck had major hail damage and you can't even tell anymore. Highly recommend!"
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">JT</div>
+            <div>
+              <div class="author-name">James Thompson</div>
+              <div class="author-detail">Dent Removal Customer</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote>
+            "I've been bringing my fleet vehicles here for years. Consistent quality, great communication, and they always work around our schedule. Best auto body shop in the area, hands down."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">SC</div>
+            <div>
+              <div class="author-name">Sarah Chen</div>
+              <div class="author-detail">Fleet Manager</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Estimate Section -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Get In Touch</span>
+          <h2 id="contact-heading">Request a Free Estimate</h2>
+          <p>
+            Fill out the form and we'll get back to you within 24 hours with a detailed estimate.
+            You can also call us directly or stop by the shop for an in-person assessment.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Address</strong>
+                <p>1234 Main Street, Suite 100<br>Anytown, ST 12345</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Phone</strong>
+                <p><a href="tel:+15551234567">(555) 123-4567</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Hours</strong>
+                <p>Mon-Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 2:00 PM<br>Sun: Closed</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:info@precisionautobody.com">info@precisionautobody.com</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form id="estimate-form" class="estimate-form" aria-label="Request estimate form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="est-name">Full Name</label>
+                <input type="text" id="est-name" name="name" placeholder="John Doe" required autocomplete="name">
+              </div>
+              <div class="form-field">
+                <label for="est-phone">Phone Number</label>
+                <input type="tel" id="est-phone" name="phone" placeholder="(555) 123-4567" required autocomplete="tel">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="est-email">Email Address</label>
+                <input type="email" id="est-email" name="email" placeholder="john@example.com" required autocomplete="email">
+              </div>
+              <div class="form-field">
+                <label for="est-service">Service Needed</label>
+                <select id="est-service" name="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="collision">Collision Repair</option>
+                  <option value="paint">Auto Painting</option>
+                  <option value="dent">Dent Removal</option>
+                  <option value="frame">Frame Straightening</option>
+                  <option value="scratch">Scratch &amp; Scuff Repair</option>
+                  <option value="insurance">Insurance Claim</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="est-vehicle">Vehicle (Year, Make, Model)</label>
+              <input type="text" id="est-vehicle" name="vehicle" placeholder="2023 Toyota Camry">
+            </div>
+            <div class="form-field">
+              <label for="est-message">Describe the Damage</label>
+              <textarea id="est-message" name="message" rows="4" placeholder="Please describe the damage to your vehicle and how it occurred..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span class="btn-text">Send Estimate Request</span>
               <span class="btn-loading hidden" aria-hidden="true">
                 <svg class="spinner" viewBox="0 0 24 24" width="20" height="20">
                   <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="30 70" stroke-linecap="round"/>
                 </svg>
               </span>
             </button>
-          </div>
-          <p class="form-hint">Join 100% free. Unsubscribe anytime. No spam, ever.</p>
-          <p id="form-error-bottom" class="form-error hidden" role="alert"></p>
+            <p id="form-status" class="form-status hidden" role="alert"></p>
+          </form>
         </div>
-      </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Need Emergency Repair?</h2>
+        <p>We offer 24/7 towing services and priority scheduling for accident vehicles.</p>
+        <a href="tel:+15551234567" class="btn btn-white">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call Now: (555) 123-4567
+        </a>
+      </div>
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 AI for Small Business. All rights reserved.</p>
-      <p class="photo-credit">Photos by <a href="https://www.pexels.com/@sora-shimazaki/" target="_blank" rel="noopener">Sora Shimazaki</a>, <a href="https://www.pexels.com/@google-deepmind/" target="_blank" rel="noopener">Google DeepMind</a>, <a href="https://www.pexels.com/@shkrabastudio/" target="_blank" rel="noopener">Antoni Shkraba</a>, <a href="https://www.pexels.com/@shantanu-kumar-431078/" target="_blank" rel="noopener">Shantanu Kumar</a>, and <a href="https://www.pexels.com/@fauxels/" target="_blank" rel="noopener">fauxels</a> on <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="8" fill="currentColor"/>
+                <path d="M8 20h16M10 16h12M7 24h18M11 12h10" stroke="#0f1117" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="logo-text">Precision <span class="logo-accent">Auto Body</span></span>
+          </a>
+          <p class="footer-desc">Professional auto body repair and restoration services. Quality craftsmanship with a lifetime warranty.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Collision Repair</a></li>
+            <li><a href="#services">Auto Painting</a></li>
+            <li><a href="#services">Dent Removal</a></li>
+            <li><a href="#services">Frame Straightening</a></li>
+            <li><a href="#services">Insurance Claims</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+15551234567">(555) 123-4567</a></li>
+            <li><a href="mailto:info@precisionautobody.com">info@precisionautobody.com</a></li>
+            <li>1234 Main Street</li>
+            <li>Anytown, ST 12345</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Precision Auto Body. All rights reserved.</p>
+        <p class="photo-credit">Stock photos by <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> — to be replaced with original images</p>
+      </div>
     </div>
   </footer>
 
@@ -279,9 +652,9 @@
           <polyline points="22 4 12 14.01 9 11.01"/>
         </svg>
       </div>
-      <h3 id="modal-title">You're in!</h3>
-      <p>Check your inbox for a welcome email. Your first issue arrives next week.</p>
-      <button class="btn-modal-close" id="modal-close">Got it</button>
+      <h3 id="modal-title">Estimate Request Sent!</h3>
+      <p>Thank you! We'll review your request and get back to you within 24 hours with a detailed estimate.</p>
+      <button class="btn btn-primary btn-modal-close" id="modal-close">Got It</button>
     </div>
   </div>
 
